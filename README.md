@@ -4,7 +4,7 @@ Financial econometrics in R: ARMA &amp; GARCH/TGARCH volatility modeling (Dhaka 
 
 Time-series and volatility modeling of equity indices, dynamic asset correlations, and exchange rate cointegration conducted in R.
 
-## Overview
+## Overview 
 
 This repository contains the final report, reproducible R script, and raw datasets covering three econometric analyses:
 
