@@ -43,5 +43,5 @@ This repository contains the final report, reproducible R script, and raw datase
 
 1. Open R or RStudio and set the working directory to the cloned repository folder.
 2. Install the required packages (if not already installed):
-   ```r
-   install.packages(c("fBasics", "quantmod", "fGarch", "rugarch", "MTS"))
+   `install.packages(c("fBasics", "quantmod", "fGarch", "rugarch", "MTS"))`
+3. Run `analysis.R`.
